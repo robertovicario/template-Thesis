@@ -9,7 +9,7 @@
 
 ## Thesis
 
-| <a href="https://doi.org/10.17863/CAM.11283"><i class="fa-solid fa-file-pdf" style="font-size: 256px; line-height: 256px;"></i></a> |
+| <a href="https://doi.org/10.17863/CAM.11283"><img src="docs/svg/file-pdf-solid.svg" alt="PDF (ENG)" height="256"></a> |
 | :-: |
 | **[ENG](https://doi.org/10.17863/CAM.11283)** |
 
