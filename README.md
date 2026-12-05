@@ -25,15 +25,14 @@ This thesis investigates the physical and mathematical consequences of cosmic ex
 
 ## Thesis
 
-| <a href="https://doi.org/10.17863/CAM.11283"><img src="docs/svg/file-pdf-solid.svg" alt="PDF (ENG)" height="32"></a> |
-| :-: |
-| **[\[ENG\]](https://doi.org/10.17863/CAM.11283)** |
+- **English [ENG]:** [View PDF](https://doi.org/10.17863/CAM.11283)
+
 
 ## Credits
 
 > [!WARNING]
 >
-> Please use this work responsibly. It was published by Stephen William Hawking for the completion of the Ph.D. in Physics at University of Cambridge. If you use or reference this work, please cite it as follows:
+> Please use this work responsibly. It was published by Stephen William Hawking for the completion of the Ph.D. in Physics at University of Cambridge. If you use or reference this repository, please cite it as follows:
 >
 > ```bibtex
 > @software{Hawking_Properties_of_Expanding,

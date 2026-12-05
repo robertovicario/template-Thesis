@@ -21,15 +21,16 @@
 
 ## Thesis
 
-|{% for lang in languages %} <a href="{{ lang.url }}"><img src="docs/svg/file-pdf-solid.svg" alt="PDF ({{ lang.abbreviation }})" height="64"></a> |{% endfor +%}
-|{% for lang in languages %} :-: |{% endfor +%}
-|{% for lang in languages %} **[\[{{ lang.abbreviation }}\]]({{ lang.url }})** |{% endfor +%}
+{% for lang in languages %}
+- **{{ lang.full }} [{{ lang.abbreviation }}]:** [View PDF]({{ lang.url }})
+
+{% endfor %}
 
 ## Credits
 
 > [!WARNING]
 >
-> Please use this work responsibly. It was published by {{ authors[0].full_name }} for the completion of the {{ degree.abbreviation }} in {{ faculty }} at {{ university }}. If you use or reference this work, please cite it as follows:
+> Please use this work responsibly. It was published by {{ authors[0].full_name }} for the completion of the {{ degree.abbreviation }} in {{ faculty }} at {{ university }}. If you use or reference this repository, please cite it as follows:
 >
 > ```bibtex
 > {{ bibtex | trim | replace('\n', '\n> ') }}
