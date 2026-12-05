@@ -3,15 +3,15 @@
 
 # Properties of Expanding Universes
 
-> Student: Stephen William Hawking
+> **Student:** Stephen William Hawking
 
-> Supervisor: Dennis William Sciama
+> **Supervisor:** Dennis William Sciama
 
 ## Thesis
 
-| <a href="https://doi.org/10.17863/CAM.11283"><img src="docs/ENG.png" alt="ENG" height="256"></a> |
+| <a href="https://doi.org/10.17863/CAM.11283"><i class="fa-solid fa-file-pdf" style="font-size: 256px; line-height: 256px;"></i></a> |
 | :-: |
-| **[ENG]** |
+| **[ENG](https://doi.org/10.17863/CAM.11283)** |
 
 ## Abstract
 
@@ -20,9 +20,13 @@ This thesis investigates the physical and mathematical consequences of cosmic ex
 ## Table of Contents
 
 1. The Hoyle-Narlikar Theory of Gravitation
+
 2. Perturbations of an Expanding Universe
+
 3. Gravitational Radiation in an Expanding Universe
+
 4. Singularities
+
 
 ## Credits
 

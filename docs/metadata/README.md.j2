@@ -4,7 +4,7 @@
 # {{ title }}
 
 {% for author in authors %}
-> {{ author.role }}: {{ author.full_name }}
+> **{{ author.role }}:** {{ author.full_name }}
 {% if not loop.last %}
 
 {% endif %}
@@ -12,9 +12,9 @@
 
 ## Thesis
 
-|{% for lang in languages %} <a href="{{ lang.url }}"><img src="docs/{{ lang.abbreviation }}.png" alt="{{ lang.abbreviation }}" height="256"></a> |{% endfor +%}
+|{% for lang in languages %} <a href="{{ lang.url }}"><i class="fa-solid fa-file-pdf" style="font-size: 256px; line-height: 256px;"></i></a> |{% endfor +%}
 |{% for lang in languages %} :-: |{% endfor +%}
-|{% for lang in languages %} **[{{ lang.abbreviation }}]** |{% endfor +%}
+|{% for lang in languages %} **[{{ lang.abbreviation }}]({{ lang.url }})** |{% endfor +%}
 
 ## Abstract
 
@@ -24,6 +24,7 @@
 
 {% for chapter in toc %}
 {{ loop.index }}. {{ chapter }}
+
 {% endfor %}
 
 ## Credits
