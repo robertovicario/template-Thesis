@@ -25,7 +25,7 @@ This thesis investigates the physical and mathematical consequences of cosmic ex
 
 ## Thesis
 
-- **English [ENG]:** [View PDF](https://doi.org/10.17863/CAM.11283)
+- **English [en]:** [Properties of Expanding Universes](https://doi.org/10.17863/CAM.11283)
 
 
 ## Credits
