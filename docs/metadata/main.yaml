@@ -1,0 +1,49 @@
+version: "1.0.0"
+
+university: "University of Cambridge"
+department: "Department of Applied Mathematics and Theoretical Physics"
+faculty: "Physics"
+degree:
+    full: "Doctor of Philosophy"
+    abbreviation: "Ph.D."
+    field: "Theoretical Physics"
+
+title: "Properties of Expanding Universes"
+subtitle: null
+authors:
+    - role: "Student"
+      family_names: "Hawking"
+      given_names: "Stephen William"
+      full_name: "Stephen William Hawking"
+      affiliation: "University of Cambridge"
+      orcid: "https://orcid.org/0000-0002-9079-593X"
+    - role: "Supervisor"
+      family_names: "Sciama"
+      given_names: "Dennis William"
+      full_name: "Dennis William Sciama"
+      affiliation: "University of Cambridge"
+      orcid: null
+year: 1966
+academic_year: null
+date: null
+location: "Cambridge, United Kingdom"
+
+languages:
+    - full: "English"
+      abbreviation: "ENG"
+      code: "en"
+      url: "https://doi.org/10.17863/CAM.11283"
+
+abstract: "This thesis investigates the physical and mathematical consequences of cosmic expansion. It examines the limitations of the Hoyle-Narlikar theory of gravitation and studies the evolution of perturbations in homogeneous and isotropic cosmological models. Particular attention is devoted to galaxy formation and the propagation and absorption of gravitational radiation. Asymptotic expansion methods are employed to investigate gravitational radiation and its mathematical properties. Finally, the thesis establishes the inevitability of cosmological singularities under sufficiently general physical and geometrical conditions."
+toc:
+    - "The Hoyle-Narlikar Theory of Gravitation"
+    - "Perturbations of an Expanding Universe"
+    - "Gravitational Radiation in an Expanding Universe"
+    - "Singularities"
+
+repository: null
+license:
+    full: "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International"
+    abbreviation: "CC-BY-NC-SA-4.0"
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0"
+publisher: null

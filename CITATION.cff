@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+    - family-names: "Hawking"
+      given-names: "Stephen William"
+      affiliation: "University of Cambridge"
+      orcid: "https://orcid.org/0000-0002-9079-593X"
+    - family-names: "Sciama"
+      given-names: "Dennis William"
+      affiliation: "University of Cambridge"
+title: "Properties of Expanding Universes"
+version: "1.0.0"

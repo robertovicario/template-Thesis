@@ -1,0 +1,42 @@
+| <img src="docs/theme/logo.svg" width="128"> |
+| :-: |
+
+# {{ title }}
+
+{% for author in authors %}
+> {{ author.role }}: {{ author.full_name }}
+{% endfor %}
+
+## Thesis
+
+|{% for lang in languages %} <a href="{{ lang.url }}"><img src="docs/{{ lang.abbreviation }}.png" alt="{{ lang.abbreviation }}" height="256"></a> |{% endfor +%}
+|{% for lang in languages %} :-: |{% endfor +%}
+|{% for lang in languages %} **[{{ lang.abbreviation }}]** |{% endfor +%}
+
+## Abstract
+
+{{ abstract }}
+
+## Table of Contents
+
+{% for chapter in toc %}
+{{ loop.index }}. {{ chapter }}
+{% endfor %}
+
+## Credits
+
+> [!WARNING]
+>
+> Please use this work responsibly. It was published by {{ authors[0].full_name }} for the completion of the {{ degree.abbreviation }} in {{ faculty }} at {{ university }}. If you use or reference this work, please cite it as follows:
+>
+> ```bibtex
+> {{ bibtex | trim | replace('\n', '\n> ') }}
+> ```
+
+## License
+
+{% if license %}
+This project is distributed under the [{{ license.full }}]({{ license.url }}) license. You can find the complete text of the license in the project repository.
+{% else %}
+No license has been specified.
+{% endif %}
