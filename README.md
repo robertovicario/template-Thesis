@@ -3,15 +3,10 @@
 
 # Properties of Expanding Universes
 
-> **Student:** Stephen William Hawking
-
-> **Supervisor:** Dennis William Sciama
-
-## Thesis
-
-| <a href="https://doi.org/10.17863/CAM.11283"><img src="docs/svg/file-pdf-solid.svg" alt="PDF (ENG)" height="256"></a> |
-| :-: |
-| **[ENG](https://doi.org/10.17863/CAM.11283)** |
+> - **Student:** Stephen William Hawking
+> 
+> - **Supervisor:** Dennis William Sciama
+> 
 
 ## Abstract
 
@@ -27,6 +22,12 @@ This thesis investigates the physical and mathematical consequences of cosmic ex
 
 4. Singularities
 
+
+## Thesis
+
+| <a href="https://doi.org/10.17863/CAM.11283"><img src="docs/svg/file-pdf-solid.svg" alt="PDF (ENG)" height="32"></a> |
+| :-: |
+| **[\[ENG\]](https://doi.org/10.17863/CAM.11283)** |
 
 ## Credits
 
