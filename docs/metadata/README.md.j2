@@ -5,6 +5,9 @@
 
 {% for author in authors %}
 > {{ author.role }}: {{ author.full_name }}
+{% if not loop.last %}
+
+{% endif %}
 {% endfor %}
 
 ## Thesis

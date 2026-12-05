@@ -4,6 +4,7 @@
 # Properties of Expanding Universes
 
 > Student: Stephen William Hawking
+
 > Supervisor: Dennis William Sciama
 
 ## Thesis
@@ -30,9 +31,10 @@ This thesis investigates the physical and mathematical consequences of cosmic ex
 > Please use this work responsibly. It was published by Stephen William Hawking for the completion of the Ph.D. in Physics at University of Cambridge. If you use or reference this work, please cite it as follows:
 >
 > ```bibtex
-> @misc{hawking1966properties,
+> @software{Hawking_Properties_of_Expanding,
 >     author = {Hawking, Stephen William and Sciama, Dennis William},
->     title = {Properties of Expanding Universes}
+>     title = {{Properties of Expanding Universes}},
+>     version = {1.0.0}
 > }
 > ```
 
